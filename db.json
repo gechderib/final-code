@@ -105,6 +105,27 @@
       "total": 98,
       "createdDate": "2025-08-20T16:53:44.005Z",
       "updatedDate": "2025-08-20T16:53:44.005Z"
+    },
+    {
+      "id": "1755712037367",
+      "customer": "Fasikaw K",
+      "email": "fk@gmail.com",
+      "status": "completed",
+      "items": [
+        {
+          "name": "PC",
+          "quantity": 1,
+          "price": 455
+        },
+        {
+          "name": "Monitor ",
+          "quantity": 1,
+          "price": 44.97
+        }
+      ],
+      "total": 499.97,
+      "createdDate": "2025-08-20T17:47:17.367Z",
+      "updatedDate": "2025-08-20T17:47:28.680Z"
     }
   ],
   "customers": [

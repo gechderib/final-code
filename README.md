@@ -4,14 +4,24 @@ This is a starter template for a take-home assignment. It is intentionally incom
 
 ## ⚙️ Setup Instructions
 
+
 ```bash
 git clone [repo-url]
 cd vite-react-event-dashboard
 npm install
 npm run dev        # Start frontend
 npm run serve:api  # If you prefer to use json-server Start mock API (json-server on port 3001)
-
 ```
+
+## 🐳 Docker Usage
+
+To run both the frontend and mock API using Docker Compose:
+
+```bash
+docker compose up --build
+```
+
+This will start the frontend on port 5173 and the mock API on port 3001.
 
 ## 💡 Notes
 

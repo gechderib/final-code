@@ -1,0 +1,18 @@
+services:
+  frontend:
+    build: .
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_BASE_URL=http://localhost:3001
+    depends_on:
+      - api
+    command: npm run dev
+  api:
+    image: node:20-alpine
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "3001:3001"
+    command: sh -c "npm install && npx json-server --watch db.json --port 3001"
