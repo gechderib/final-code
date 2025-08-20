@@ -1,6 +1,6 @@
 import type { Order, Customer, User, CreateOrderFormData, OrderFilters } from '../types';
 
-const API_BASE_URL = 'http://localhost:3001';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3001';
 
 // Generic fetch function with error handling
 async function apiRequest<T>(endpoint: string, options?: RequestInit): Promise<T> {
