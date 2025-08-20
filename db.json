@@ -1,0 +1,163 @@
+{
+  "orders": [
+    {
+      "id": "4",
+      "customer": "Alice Brown",
+      "email": "alice.brown@example.com",
+      "status": "cancelled",
+      "total": 89.99,
+      "items": [
+        {
+          "name": "Product E",
+          "quantity": 1,
+          "price": 89.99
+        }
+      ],
+      "createdDate": "2024-01-22T11:20:00Z",
+      "updatedDate": "2025-08-20T17:03:25.737Z"
+    },
+    {
+      "id": "5",
+      "customer": "Charlie Wilson",
+      "email": "charlie.wilson@example.com",
+      "status": "pending",
+      "total": 675.25,
+      "items": [
+        {
+          "name": "Product F",
+          "quantity": 3,
+          "price": 199.99
+        },
+        {
+          "name": "Product G",
+          "quantity": 1,
+          "price": 75.28
+        }
+      ],
+      "createdDate": "2024-01-25T14:10:00Z",
+      "updatedDate": "2025-08-20T16:09:50.083Z"
+    },
+    {
+      "id": "1755706014106",
+      "customer": "Getachew Derib",
+      "email": "gechderib1221@gmail.com",
+      "status": "completed",
+      "items": [
+        {
+          "name": "Two One ",
+          "quantity": 1,
+          "price": 33.97
+        }
+      ],
+      "total": 33.97,
+      "createdDate": "2025-08-20T16:06:54.106Z",
+      "updatedDate": "2025-08-20T16:11:32.065Z"
+    },
+    {
+      "id": "1755706836720",
+      "customer": "Solomon Kassahun",
+      "email": "solomon@gmail.com",
+      "status": "processing",
+      "items": [
+        {
+          "name": "Bag",
+          "quantity": 1,
+          "price": 90
+        }
+      ],
+      "total": 90,
+      "createdDate": "2025-08-20T16:20:36.720Z",
+      "updatedDate": "2025-08-20T16:20:49.590Z"
+    },
+    {
+      "id": "1755706989107",
+      "customer": "John Jack",
+      "email": "john@gmail.com",
+      "status": "pending",
+      "items": [
+        {
+          "name": "test one",
+          "quantity": 3,
+          "price": 54
+        },
+        {
+          "name": "test two",
+          "quantity": 1,
+          "price": 89
+        }
+      ],
+      "total": 251,
+      "createdDate": "2025-08-20T16:23:09.107Z",
+      "updatedDate": "2025-08-20T16:23:09.107Z"
+    },
+    {
+      "id": "1755708824005",
+      "customer": "Abrham Belachew",
+      "email": "abra@gmail.com",
+      "status": "pending",
+      "items": [
+        {
+          "name": "three",
+          "quantity": 1,
+          "price": 98
+        }
+      ],
+      "total": 98,
+      "createdDate": "2025-08-20T16:53:44.005Z",
+      "updatedDate": "2025-08-20T16:53:44.005Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "+1-555-0123",
+      "address": "123 Main St, New York, NY 10001"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "phone": "+1-555-0456",
+      "address": "456 Oak Ave, Los Angeles, CA 90210"
+    },
+    {
+      "id": "3",
+      "name": "Bob Johnson",
+      "email": "bob.johnson@example.com",
+      "phone": "+1-555-0789",
+      "address": "789 Pine Rd, Chicago, IL 60601"
+    },
+    {
+      "id": "4",
+      "name": "Alice Brown",
+      "email": "alice.brown@example.com",
+      "phone": "+1-555-0321",
+      "address": "321 Elm St, Houston, TX 77001"
+    },
+    {
+      "id": "5",
+      "name": "Charlie Wilson",
+      "email": "charlie.wilson@example.com",
+      "phone": "+1-555-0654",
+      "address": "654 Maple Dr, Phoenix, AZ 85001"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "user",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ]
+}

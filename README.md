@@ -33,3 +33,10 @@ npm run serve:api  # If you prefer to use json-server Start mock API (json-serve
 - [ ] Write at least 2 meaningful tests
 
 ##
+
+for form and validation use zod
+for fetching and api request use react-query(tanstack)
+for styling use tailwind css
+use a custom hook
+create db.json and add the required data, like to use a json-server
+the code has to be modular and easy to understand 
